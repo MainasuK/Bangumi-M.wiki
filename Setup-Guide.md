@@ -1,5 +1,5 @@
 ## Prepare
-- [x] The latest version Xcode
+- [x] The latest version of Xcode
 - [x] The BangumiApi.swift file
 
 
